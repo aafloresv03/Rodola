@@ -1,0 +1,197 @@
+:root {
+  --yellow: #f2c200;
+  --red: #d0021b;
+  --black: #000;
+  --black2: #121212;
+  --panel: #1a1a1a;
+  --text: #ffffff;
+  --muted: #cfcfcf;
+  --muted-soft: #9a9a9a;
+}
+
+body {
+  background: var(--black);
+  color: var(--text);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont;
+}
+
+/* ================= NAV ================= */
+.navbar {
+  background: #000;
+}
+
+.navbar-brand {
+  color: var(--yellow) !important;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  padding: 90px 0;
+}
+
+.bg-black-2 {
+  background: var(--black2);
+}
+
+/* ================= TEXT ================= */
+.text-yellow {
+  color: var(--yellow) !important;
+}
+.text-red {
+  color: var(--red) !important;
+}
+.text-muted {
+  color: var(--muted) !important;
+}
+.text-muted-soft {
+  color: var(--muted-soft) !important;
+}
+
+/* ================= HERO ================= */
+.hero-urban {
+  padding: 110px 0;
+  background:
+    radial-gradient(
+      800px 300px at 50% 0%,
+      rgba(242, 194, 0, 0.18),
+      transparent 60%
+    ),
+    #000;
+  border-bottom: 1px solid rgba(242, 194, 0, 0.25);
+}
+
+/* ================= CARDS ================= */
+.urban-card {
+  background: var(--panel);
+  border: 1px solid rgba(242, 194, 0, 0.35);
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.urban-card h5 {
+  color: #fff;
+}
+
+.urban-card p {
+  color: var(--muted);
+}
+
+/* ================= RESERVAS ================= */
+.urban-reservas {
+  max-width: 1100px;
+  margin: auto;
+  background: linear-gradient(180deg, #1c1c1c, #141414);
+  border: 2px solid rgba(242, 194, 0, 0.65);
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+/* TÍTULOS DENTRO */
+.urban-reservas h3,
+.urban-reservas h4 {
+  color: #fff;
+}
+
+/* LABELS — PROBLEMA PRINCIPAL SOLUCIONADO */
+.urban-reservas label {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+  background: #ffffff;
+  color: #000;
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: none;
+  font-weight: 600;
+}
+
+.form-control::placeholder {
+  color: #666;
+  font-weight: 500;
+}
+
+/* Texto explicativo */
+.urban-reservas small,
+.urban-reservas .helper-text {
+  color: var(--muted-soft);
+  font-size: 0.9rem;
+}
+
+/* ================= BOTONES ================= */
+.btn-yellow {
+  background: var(--yellow);
+  color: #000;
+  font-weight: 800;
+  border: none;
+  border-radius: 14px;
+}
+
+.btn-yellow:hover {
+  background: #d8ac00;
+}
+
+.btn-red-accent {
+  background: var(--red);
+  color: #fff;
+  font-weight: 900;
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  transition: 0.2s ease;
+}
+
+.btn-red-accent:hover {
+  background: #9e0016;
+  box-shadow: 0 6px 18px rgba(208, 2, 27, 0.45);
+}
+
+/* ================= BADGES ================= */
+.badge-yellow {
+  background: rgba(242, 194, 0, 0.15);
+  border: 1px solid rgba(242, 194, 0, 0.6);
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+.badge-outline-red {
+  border: 1px solid var(--red);
+  color: var(--red);
+}
+
+/* ================= PLACEHOLDERS ================= */
+.placeholder-box {
+  background: #1e1e1e;
+  border: 1px dashed rgba(242, 194, 0, 0.4);
+  color: #888;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  border-top: 1px solid rgba(242, 194, 0, 0.25);
+  color: #aaa;
+  padding: 20px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-urban {
+    padding: 70px 0;
+  }
+
+  .urban-reservas {
+    padding: 25px !important;
+  }
+}
